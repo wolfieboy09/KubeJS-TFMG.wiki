@@ -1,5 +1,2 @@
-Welcome to the KubeJS TFMG wiki!
-
-This is the wiki of **KubeJS TFMG**
-
-# Recipe examples are [here](https://github.com/wolfieboy09/KubeJS-TFMG/wiki/Recipes)
+# DEPRICATED
+Use the kubejs wiki here: https://kubejs.com/wiki/addons/kubejs-tfmg
