@@ -1,2 +1,2 @@
-# DEPRICATED
-Use the kubejs wiki here: https://kubejs.com/wiki/addons/kubejs-tfmg
+# DEPRECATED
+https://the-metallurgists.github.io/tfmg/pack-developers/kubejs/
